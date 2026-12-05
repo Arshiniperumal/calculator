@@ -199,11 +199,10 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 </html>
 '''
 ## OUTPUT
-![alt text](<Screenshot 2026-12-05 152958.png>)
-![alt text](<Screenshot 2026-12-05 153019.png>)
-## RESULT
+![Calculator Output](./Screenshot%202026-12-05%20152958.png)
 
-Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
+![Calculator Result](./Screenshot%202026-12-05%20153019.png)
+
 
 ## RESULT
 
