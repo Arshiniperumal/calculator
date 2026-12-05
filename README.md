@@ -199,10 +199,10 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 </html>
 '''
 ## OUTPUT
-![Calculator Output](./Screenshot%202026-12-05%20152958.png)
 
-![Calculator Result](./Screenshot%202026-12-05%20153019.png)
+![Calculator Output](Screenshot%202026-12-05%20152958.png)
 
+![Calculator Result](Screenshot%202026-12-05%20153019.png)
 
 ## RESULT
 
